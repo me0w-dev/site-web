@@ -1,0 +1,6 @@
+:root{
+    --background-image : url();
+}
+body{
+    background-image : var(--background-image);
+}
